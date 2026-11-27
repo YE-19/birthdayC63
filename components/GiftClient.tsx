@@ -655,7 +655,7 @@ export default function GiftClient({ data }: Props) {
       <footer style={{ textAlign: 'center', padding: '40px 15px 110px 15px', position: 'relative', zIndex: 20 }}>
         <div style={{ fontSize: '1.8rem', marginBottom: '8px' }}>👑</div>
         <p style={{ color: '#f472b6', fontStyle: 'italic', fontSize: '1.1rem' }}>
-          Made with all my love for you, Ahmed ❤️
+          Made with all my love for you, Mazen ❤️
         </p>
         <p style={{ fontSize: '0.8rem', color: '#64748b', marginTop: '6px', letterSpacing: '0.15em' }}>
           FOREVER & ALWAYS
